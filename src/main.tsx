@@ -1,0 +1,10 @@
+import { createRoot, hydrateRoot } from 'react-dom/client'
+import '@fontsource/cormorant-garamond/latin-400.css'
+import '@fontsource/cormorant-garamond/latin-400-italic.css'
+import '@fontsource/manrope/latin-500.css'
+import 'lenis/dist/lenis.css'
+import './styles.css'
+import App from './App'
+const root = document.getElementById('root')!
+if (root.hasChildNodes()) hydrateRoot(root, <App />)
+else createRoot(root).render(<App />)
